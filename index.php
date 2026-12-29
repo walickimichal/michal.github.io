@@ -69,10 +69,10 @@ more specifically:
      graphs, but with an unidentifeid mistake - if you find it, please, let me
      know. Plain compactness may not suffice to establish the general result. -->
 
- 3. <A HREF="count-parity-safe.pdf">digraphs with countably may ends</A>, with <A HREF="count-parity-safe-proof.lean">the proof verified in Lean</A> 
+  3. <A HREF="count-parity-safe.pdf">digraphs with countably may ends</A>, with <A HREF="count-parity-safe-proof.lean">the proof verified in Lean</A> 
 
-
-4. We have a counter-example for graphs with uncountable number of ends; a general formulation of the necessary conditions for kernel existence should appear during the first half of 2027.
+  4. We have a counter-example for graphs with uncountable number of ends; 
+     a general formulation of the necessary conditions for kernel existence should appear during the first half of 2027.
 
  </H4>
 
