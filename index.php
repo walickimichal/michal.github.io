@@ -64,10 +64,10 @@ more specifically:
 
   2. A <A HREF="PoisonGame.pdf"> variant of Poison Game,</A> introduced by Duchet and
      Meyniel for finite digraphs, which can be useful for proving (non)existence of
-     (semi)kernels in the infinite digraphs.  
-<p> (2 is attempted used <A HREF="2paradoxes.pdf">here</A> to establish the claim for all
+     (semi)kernels in the infinite digraphs (with a <A HREF="PoisonGame-correction.pdf">correction</A> limiting the claim from arbitrary digraphs to ones with countable out-branching) 
+<!-- <p> (2 is attempted used <A HREF="2paradoxes.pdf">here</A> to establish the claim for all
      graphs, but with an unidentifeid mistake - if you find it, please, let me
-     know. Plain compactness may not suffice to establish the general result.
+     know. Plain compactness may not suffice to establish the general result. -->
 
  3. <A HREF="count-parity-safe.pdf">digraphs with countably may ends</A>, with <A HREF="count-parity-safe-proof.lean">the proof verified in Lean</A> 
  </H4>
